@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Idea Reverse Engineering"
+  short_description: "Reconstruct how a research idea could arise"
+  default_prompt: "Use $paper-idea-reverse-engineering to reconstruct the idea behind this paper."
