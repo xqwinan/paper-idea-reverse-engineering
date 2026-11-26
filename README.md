@@ -44,13 +44,3 @@ git clone --branch v0.1.0 --single-branch https://github.com/xqwinan/paper-idea-
 For staged reading, start a fresh conversation with a problem brief that omits the method and any revealing title or captions. Ask the skill for its candidate routes and a test that could change its mind. Share the paper after it replies. The protocol limits exposure in the conversation. A model may still recognize a familiar result.
 
 See [worked analyses](examples/) and [evaluation records](evaluations/) for results and limitations.
-
-## Acknowledgments
-
-PaperForge inspired the emphasis on plausible research intuition, fragile assumptions, and small tests. Its public repository did not declare a reuse license at the reviewed commit. This project's instructions and examples were written independently. [PaperForge by Feijiang Han](https://github.com/FeijiangHan/PaperForge/tree/f419301b2bd02c0278e7cdf6cee65e88fa10ca59)
-
-The closely related ParaSkill reconstructs how a finished idea could have formed and gives downstream research agents a structured diagnosis. This project adds a pre-reveal exercise with a preserved decision, makes rival explanations drive the experimental audit, and packages thinking patterns for reuse by researchers. [ReverseEngineerPaperIdea](https://huggingface.co/datasets/bhxdianzhang/ReverseEngineerPaperIdea)
-
-The staged exercise and diagnostic comparisons draw on [Fischhoff's study of hindsight](https://pmc.ncbi.nlm.nih.gov/articles/PMC1743746/) and [Platt's strong inference](https://pubmed.ncbi.nlm.nih.gov/17739513/).
-
-The [MIT license](LICENSE) covers this project's original material. Linked papers and other projects retain their own terms.
